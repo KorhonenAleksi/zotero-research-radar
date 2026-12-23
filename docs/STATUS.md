@@ -1,5 +1,9 @@
 # Status
 
+## 2026-12-23, later: 0.8.2 allows Zotero 11
+
+Aleksi approved raising the limit: `strict_max_version` is now `11.*`, released as 0.8.2. The plugin's code is the same as in the build tested in Zotero 11.0 below. This settles next step 1; the other next steps are still open.
+
 ## 2026-12-23: health check (Claude, unattended)
 
 **Verdict: needs attention.** The code is fine, but Zotero 11.0 (released 2026-12-21) refuses this version because the manifest allows only up to `10.0.*`. No code changed. Version checked: 0.8.1 (commit bc993d3).

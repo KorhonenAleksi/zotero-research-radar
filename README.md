@@ -1,6 +1,6 @@
 # Zotero Research Radar
 
-A Zotero 9/10 plugin that fetches newly published articles from the journals
+A Zotero 9–11 plugin that fetches newly published articles from the journals
 you follow, ranks each one **High / Possible / Rest** against your own keyword
 rules and watched authors, and files the matches into a **Radar** collection
 in your library, with a note explaining why each one matched. It works fully
@@ -38,7 +38,7 @@ your restored copy (see the
 
 ## Install
 
-Requires Zotero 9 or 10. Back up your library first (see above).
+Requires Zotero 9, 10 or 11. Back up your library first (see above).
 
 1. Download `zotero-research-radar.xpi` from the latest
    [release](https://github.com/KorhonenAleksi/zotero-research-radar/releases/latest).
